@@ -1,276 +1,141 @@
-<!-- ╔══════════════════════════════════════════════════════════════════╗ -->
-<!--    DOLON CHANDRA ROY — GITHUB PROFILE README                        -->
-<!-- ╚══════════════════════════════════════════════════════════════════╝ -->
+<!-- PROFILE: DOLON CHANDRA ROY -->
 
 <div align="center">
   <img width="100%" src="./images/new_banner.png" alt="Dolon Chandra Roy banner" />
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=transparent&height=90&text=Dolon%20Chandra%20Roy&fontSize=52&fontColor=FFFFFF&desc=Full-Stack%20Engineer%20%C3%97%20AI-Native%20Software%20Engineer&descAlignY=75&descSize=18&descColor=00D9FF&animation=fadeIn" width="100%" alt="Dolon Chandra Roy - Full-Stack Engineer and AI-Native Software Engineer" />
+  <img src="https://capsule-render.vercel.app/api?type=transparent&height=84&text=Dolon%20Chandra%20Roy&fontSize=50&fontColor=FFFFFF&desc=Full-Stack%20Developer%20%C2%B7%20AI-Native%20Software%20Engineering&descAlignY=76&descSize=17&descColor=00D9FF&animation=fadeIn" width="100%" alt="Dolon Chandra Roy — Full-Stack Developer focused on AI-Native Software Engineering" />
 </div>
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=760&lines=Building+AI-native+products+that+ship+%F0%9F%9A%80;Full-Stack+Engineering+%2B+Applied+AI;RAG+Pipelines+%C2%B7+LLM+Agents+%C2%B7+Vector+Search;Laravel+%C2%B7+React+%C2%B7+Next.js+%C2%B7+Python;From+idea+to+production-ready+systems" alt="Typing introduction: AI-native products, full-stack engineering, RAG pipelines, LLM agents" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2600&pause=900&color=8B9BB4&center=true&vCenter=true&width=700&lines=I+design+systems+that+think%2C+scale%2C+and+ship.;RAG+pipelines+%C2%B7+LLM+agents+%C2%B7+production+web+apps;Clean+architecture.+Practical+AI.+Real+products." alt="Typing: I design systems that think, scale, and ship." />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://dolon-roy.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=00D9FF"  alt="Portfolio 0D1117" /></a>
-  <a href="https://github.com/DeveloperDolon"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white"  alt="GitHub 0D1117" /></a>
-  <a href="https://www.linkedin.com/in/dolon-chandra-roy-5a4abb237/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2"  alt="LinkedIn 0D1117" /></a>
-  <a href="mailto:dolonr718@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335"  alt="Email 0D1117" /></a>
+  <a href="https://dolon-roy.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=00D9FF" alt="Portfolio" /></a>
+  <a href="https://github.com/DeveloperDolon"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/dolon-chandra-roy-5a4abb237/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
+  <a href="mailto:dolonr718@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=DeveloperDolon&style=for-the-badge&color=0d1117&label=PROFILE+VIEWS&labelColor=00D9FF"  alt="Profile views counter" />
-  <img src="https://img.shields.io/badge/Based_in-Dhaka%2C_Bangladesh-0D1117?style=for-the-badge&labelColor=1a1b27"  alt="Based in Dhaka, Bangladesh 0D1117" />
-  <img src="https://img.shields.io/badge/Status-Open_to_Opportunities-0D1117?style=for-the-badge&labelColor=00a86b"  alt="Status Open to Opportunities 0D1117" />
-</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:00d9ff,50:3b82f6,100:8b5cf6" alt="Section divider" />
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00d9ff,50:3b82f6,100:8b5cf6&animation=twinkling"  alt="Section divider" />
-
-## `> whoami`
+<br/>
 
 <table>
 <tr>
-<td width="58%" valign="top">
+<td width="62%" valign="top">
 
-### Hey, I'm Dolon 👋
+### The short version
 
-I'm a **Full-Stack Developer** focused on **AI-native software engineering** — building products where solid engineering and practical AI work together.
+Full-stack developer with **3+ years** of experience building real products — from scalable web platforms to **AI-native systems** that solve practical problems.
 
-With **3+ years of experience**, I ship real-world systems: scalable web platforms, production APIs, and AI features like **RAG pipelines, LLM agents, and multimodal workflows**.
+I care about the details most people skip: clear architecture, reliable APIs, and AI that earns its place in the product.
 
-- 🔭 &nbsp;Currently building AI-powered products at **GEEKIFY**
-- 🤖 &nbsp;Focused on **LLM agents, RAG systems, and applied AI**
-- 🛠️ &nbsp;Comfortable across the stack: **backend, frontend, APIs, infra**
-- 🧠 &nbsp;I care about **clarity, performance, and shipping real value**
-- 🌱 &nbsp;Always learning, always building
-
-> *"Build useful products. Keep the engineering clean. Make the AI practical."*
+- Currently building AI-powered products at **GEEKIFY**
+- Focused on **LLM agents, RAG pipelines, and production-grade AI**
+- Based in **Dhaka, Bangladesh** · open to meaningful opportunities
 
 </td>
-<td width="42%" valign="top">
+<td width="38%" valign="top">
 
-### Quick snapshot
-
-```yaml
-name: Dolon Chandra Roy
-role: Full-Stack Developer
-focus: AI-Native Software Engineering
-experience: 3+ years
-location: Dhaka, Bangladesh
-current_focus:
-  - LLM Agents
-  - RAG Systems
-  - Production AI
-open_to: New opportunities
+```ts
+const dolon = {
+  role: "Full-Stack Developer",
+  focus: "AI-Native Engineering",
+  experience: "3+ years",
+  mindset: [
+    "think clearly",
+    "build simply",
+    "ship reliably"
+  ]
+};
 ```
-
-<div align="center">
-
-| 🚀 | 💻 | 🤖 | ∞ |
-|:--:|:--:|:--:|:--:|
-| **3+** | **10+** | **AI** | **Always** |
-| Years | Projects | Focused | Learning |
-
-</div>
 
 </td>
 </tr>
 </table>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:00d9ff,50:3b82f6,100:8b5cf6"  alt="Section divider" />
-
-## `> cat tech_stack.md`
+<br/>
 
 <div align="center">
+<table>
+<tr>
+<td align="center" width="33%" valign="top">
+<img src="https://img.shields.io/badge/01-00D9FF?style=flat-square" alt="01" /><br/><br/>
+<b>AI Systems</b><br/>
+<sub>RAG pipelines, LLM agents, multimodal workflows — built for real use, not demos.</sub>
+</td>
+<td align="center" width="33%" valign="top">
+<img src="https://img.shields.io/badge/02-3B82F6?style=flat-square" alt="02" /><br/><br/>
+<b>Product Engineering</b><br/>
+<sub>From idea to shipped product with clean UX, solid APIs, and maintainable code.</sub>
+</td>
+<td align="center" width="33%" valign="top">
+<img src="https://img.shields.io/badge/03-8B5CF6?style=flat-square" alt="03" /><br/><br/>
+<b>Backend & Scale</b><br/>
+<sub>Reliable services, data models, and systems that stay calm under growth.</sub>
+</td>
+</tr>
+</table>
+</div>
 
-<p><sub>Tools I use to build reliable, AI-native products end to end.</sub></p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:00d9ff,50:3b82f6,100:8b5cf6" alt="Section divider" />
+
+### Stack
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,ts,js,react,nextjs,nodejs,laravel,fastapi,postgres,mysql,redis,docker,aws,git&theme=dark&perline=7" alt="Tech stack: Python, TypeScript, JavaScript, React, Next.js, Node.js, Laravel, FastAPI, PostgreSQL, MySQL, Redis, Docker, AWS, Git" />
+  <br/><br/>
+  <img src="https://img.shields.io/badge/LangGraph-0D1117?style=flat-square&logo=graphql&logoColor=8B5CF6" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/RAG-0D1117?style=flat-square&logo=databricks&logoColor=00D9FF" alt="RAG" />
+  <img src="https://img.shields.io/badge/Vector_Search-0D1117?style=flat-square&logo=elasticsearch&logoColor=00D9FF" alt="Vector Search" />
+  <img src="https://img.shields.io/badge/Qdrant-0D1117?style=flat-square&logo=qdrant&logoColor=DC244C" alt="Qdrant" />
+  <img src="https://img.shields.io/badge/ChromaDB-0D1117?style=flat-square&logo=databricks&logoColor=8B5CF6" alt="ChromaDB" />
+  <img src="https://img.shields.io/badge/Hugging_Face-0D1117?style=flat-square&logo=huggingface&logoColor=FFD21E" alt="Hugging Face" />
+</div>
+
+<br/>
+
+### Selected work
 
 <table>
 <tr>
-<td align="center" width="50%" valign="top">
-
-### ⚡ Languages & Frameworks
-<br/>
-<img src="https://skillicons.dev/icons?i=python,ts,js,php&theme=dark"  alt="Tech stack icons: python, ts, js, php" /><br/>
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express&theme=dark"  alt="Tech stack icons: react, nextjs, nodejs, express" /><br/>
-<img src="https://skillicons.dev/icons?i=laravel,fastapi,html,css&theme=dark"  alt="Tech stack icons: laravel, fastapi, html, css" />
-
+<td width="33%" valign="top">
+<b>AskMeMe</b><br/>
+<sub>AI Digital Technician @ GEEKIFY</sub><br/><br/>
+<sub>A diagnostic-first mobile AI that investigates issues, assesses risk, and guides users to a fix before escalating to a human technician. <b>Live on Google Play.</b></sub><br/><br/>
+<sub><code>Python</code> <code>FastAPI</code> <code>LangGraph</code> <code>RAG</code></sub>
 </td>
-<td align="center" width="50%" valign="top">
-
-### 🗄️ Data, Cloud & Tools
-<br/>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,redis,docker&theme=dark"  alt="Tech stack icons: postgres, mysql, redis, docker" /><br/>
-<img src="https://skillicons.dev/icons?i=aws,git,github,linux&theme=dark"  alt="Tech stack icons: aws, git, github, linux" /><br/>
-<img src="https://skillicons.dev/icons?i=firebase,postman,vscode,vercel&theme=dark"  alt="Tech stack icons: firebase, postman, vscode, vercel" />
-
+<td width="33%" valign="top">
+<b>Geekify AI Assistant</b><br/>
+<sub>Production Multi-Agent System</sub><br/><br/>
+<sub>A self-hosted, multi-agent support system with intent routing, tool use, RAG retrieval, and conversational memory.</sub><br/><br/>
+<sub><code>Qwen</code> <code>LangGraph</code> <code>ChromaDB</code> <code>FastAPI</code></sub>
+</td>
+<td width="33%" valign="top">
+<b>Crazy Tickets</b><br/>
+<sub>Event Ticketing Platform (Australia)</sub><br/><br/>
+<sub>A multi-role ticketing platform with APIs, dashboards, and order operations built for real business workflows.</sub><br/><br/>
+<sub><code>Laravel</code> <code>Next.js</code> <code>MySQL</code></sub>
 </td>
 </tr>
 </table>
 
-### 🤖 AI / LLM Engineering
-
-<p>
-  <img src="https://img.shields.io/badge/LangChain-0D1117?style=for-the-badge&logo=chainlink&logoColor=00D9FF"  alt="LangChain 0D1117" />
-  <img src="https://img.shields.io/badge/LangGraph-0D1117?style=for-the-badge&logo=graphql&logoColor=8B5CF6"  alt="LangGraph 0D1117" />
-  <img src="https://img.shields.io/badge/RAG_Pipelines-0D1117?style=for-the-badge&logo=databricks&logoColor=00D9FF"  alt="RAG Pipelines 0D1117" />
-  <img src="https://img.shields.io/badge/Vector_Search-0D1117?style=for-the-badge&logo=elasticsearch&logoColor=00D9FF"  alt="Vector Search 0D1117" />
-  <img src="https://img.shields.io/badge/Qdrant-0D1117?style=for-the-badge&logo=qdrant&logoColor=DC244C"  alt="Qdrant 0D1117" />
-  <img src="https://img.shields.io/badge/ChromaDB-0D1117?style=for-the-badge&logo=databricks&logoColor=8B5CF6"  alt="ChromaDB 0D1117" />
-  <img src="https://img.shields.io/badge/Hugging_Face-0D1117?style=for-the-badge&logo=huggingface&logoColor=FFD21E"  alt="Hugging Face 0D1117" />
-  <img src="https://img.shields.io/badge/Multimodal_AI-0D1117?style=for-the-badge&logo=openai&logoColor=white"  alt="Multimodal AI 0D1117" />
-  <img src="https://img.shields.io/badge/Tool--Calling_Agents-0D1117?style=for-the-badge&logo=probot&logoColor=00D9FF"  alt="Tool Calling Agents 0D1117" />
-</p>
-
+<div align="right">
+  <sub>Also built: healthcare, real-estate, e-commerce, chat, and AI plugin products.</sub>
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:00d9ff,50:3b82f6,100:8b5cf6"  alt="Section divider" />
-## `> ls ./featured-projects --sort=impact`
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:00d9ff,50:3b82f6,100:8b5cf6" alt="Section divider" />
 
-<details open>
-<summary><b>🛠️ AskMeMe</b> — AI Digital Technician · Mobile App @ GEEKIFY &nbsp;·&nbsp; <sub><code>Live on Google Play</code> <code>iOS in progress</code></sub></summary>
-<br/>
-
-> **From "book a technician" to "let's fix it together."**
-> Most support tools behave like automated contact forms — they push a booking link at the first sign of trouble. **AskMeMe** flips that: it acts as an expert, first-line **AI Digital Technician** that investigates the problem, finds the root cause, evaluates risk, and walks the user through the fix — and offers a human Geekify visit only when it's *earned*.
-
-```text
-Legacy:   Problem ──▶ Basic search ──▶ Premature booking link
-AskMeMe:  Problem ──▶ Active investigation ──▶ Root-cause diagnosis
-                  ──▶ Risk evaluation ──▶ Self-remediation OR earned escalation
-```
-
-**🧭 Diagnostic-first workflow** — mirrors how a master field technician works:
-1. **Symptom gathering** — captures symptoms, device context and initial parameters
-2. **Active investigation** — targeted follow-up questions; booking links stay blocked
-3. **Contextual ingestion** — reads user-provided context such as photos, error codes and logs
-4. **Hypothesis & risk evaluation** — rates risk as *Low / Medium / High / Critical*
-5. **Guided remediation** — verified step-by-step help (and scripts) with safeguards against data loss or hardware damage
-6. **Earned escalation** — booking offered only if DIY fails or risk is critical, with the **full diagnostic dossier** handed to the technician to cut time-to-repair
-
-**✨ What makes it different**
-- 🔒 **Self-service intent lockout** — if a user says *"I want to fix this myself,"* booking offers are suppressed for Low/Medium-risk issues
-- 🚨 **Critical-risk override** — for dangers like active ransomware encryption or a swollen battery, the AI explains the hazard and offers a one-tap Geekify escalation
-- 📸 **Multimodal troubleshooting** — describe it by text/voice, or point the camera at router LEDs, rear ports or blue-screen codes
-- 🧠 **Private Geekify knowledge** — answers are grounded in Geekify's own technician SOPs, not generic web advice
-- 🧾 **Diagnostic handoff** — escalations arrive with the whole conversation history, so technicians start informed
-
-**🏗️ Architecture**
-```text
-Mobile client (React Native / Flutter)
-      │  encrypted prompt + telemetry
-      ▼
-API gateway + PII stripper  (name, email, IP, device serial removed before the LLM)
-      ▼
-Hybrid retrieval ── Dense vector search (semantic intent)
-                 └─ Sparse BM25 (exact error codes e.g. 0x80070005, SKUs)
-      ▼  Reciprocal Rank Fusion  →  cross-encoder re-ranker  →  top 3–5 Geekify SOPs
-      ▼
-Tiered model router
-   ⚡ Fast tier    – formatting, plain-English rewrites, simple Q&A
-   👁️ Vision tier  – LED / port / hardware image analysis
-   🧩 Reasoning    – scripts, crash dumps, driver conflicts
-   🎙️ Live voice   – hands-free duplex guidance (roadmap)
-      ▼
-Redis diagnostic state machine:  INVESTIGATION → DIAGNOSIS → RISK_ASSESSED → RESOLVED
-      ▼
-Streamed answer + structured UI action chips  [Diagnose Further] [Check Risk] [Run Test]
-```
-
-- 🔎 **Hybrid RAG** — dense vectors + BM25 fused with RRF and cross-encoder re-ranking, so both *meaning* and *exact strings* are matched
-- 🧮 **Redis state machine** — prompts can't emit booking links until at least two diagnostic slots are filled
-- 💸 **Cost/latency-aware routing** — requests are dispatched across model tiers by workload class
-- 🛡️ **Privacy by design** — PII stripped at the gateway before anything reaches a model
-- 💳 **Freemium model** — free conversational troubleshooting; premium unlocks visual scans, voice mode and script execution
-
-**🗺️ Platform evolution** — Private RAG on **Qdrant** · diagnostic state machines · risk-assessment & escalation logic · image-based diagnostics · subscriptions · hallucination stress-testing and AI QA · Apple App Store launch · *v2.0:* real-time voice technician, device-health monitoring and predictive maintenance
-
-<p>
-  <img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=3776AB"  alt="Python 0D1117" />
-  <img src="https://img.shields.io/badge/FastAPI-0D1117?style=flat-square&logo=fastapi&logoColor=009688"  alt="FastAPI 0D1117" />
-  <img src="https://img.shields.io/badge/LangGraph-0D1117?style=flat-square&logo=graphql&logoColor=8B5CF6"  alt="LangGraph 0D1117" />
-  <img src="https://img.shields.io/badge/Qdrant-0D1117?style=flat-square&logo=qdrant&logoColor=DC244C"  alt="Qdrant 0D1117" />
-  <img src="https://img.shields.io/badge/BM25-0D1117?style=flat-square&logo=elasticsearch&logoColor=00D9FF"  alt="BM25 0D1117" />
-  <img src="https://img.shields.io/badge/Redis-0D1117?style=flat-square&logo=redis&logoColor=DC382D"  alt="Redis 0D1117" />
-  <img src="https://img.shields.io/badge/Multimodal_LLMs-0D1117?style=flat-square&logo=openai&logoColor=white"  alt="Multimodal LLMs 0D1117" />
-  <img src="https://img.shields.io/badge/RevenueCat-0D1117?style=flat-square&logo=stripe&logoColor=F25A5A"  alt="RevenueCat 0D1117" />
-</p>
-</details>
-
-<details open>
-<summary><b>🤖 Geekify AI Chat Assistant</b> — Production Multi-Agent AI System @ GEEKIFY</summary>
-<br/>
-
-A production-grade, self-hosted AI assistant built around a multi-agent LangGraph pipeline.
-
-- 🧠 Self-hosted **Qwen2.5-1.5B-Instruct** with Hugging Face Transformers + FastAPI
-- 🎯 BGE embedding-based **semantic gating** and fact-grounded prompting
-- 🔀 **LangGraph** pipeline: `guard` → `intent` → **11 specialist agents** (computer, network, security, data, email, mobile, smart-device, hardware, cloud, CCTV, consultation)
-- 🧭 Stable **intent → domain → service → agent** routing with confidence scoring and clarification handling
-- ⚙️ Shared **ReAct** execution loop: streamed tokens, parallel tool calls, bounded iterations
-- 🔧 Per-agent service scoping + tools: `knowledge_search`, `browser_search`, `web_scrapper`
-- 🗄️ **ChromaDB** for RAG retrieval · **Mem0** for conversational memory
-- 🏗️ PostgreSQL · Redis/RQ · JWT auth · AWS Secrets Manager · Docker Compose
-
-<p>
-  <img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=3776AB"  alt="Python 0D1117" />
-  <img src="https://img.shields.io/badge/FastAPI-0D1117?style=flat-square&logo=fastapi&logoColor=009688"  alt="FastAPI 0D1117" />
-  <img src="https://img.shields.io/badge/LangGraph-0D1117?style=flat-square&logo=graphql&logoColor=8B5CF6"  alt="LangGraph 0D1117" />
-  <img src="https://img.shields.io/badge/ChromaDB-0D1117?style=flat-square&logo=databricks&logoColor=8B5CF6"  alt="ChromaDB 0D1117" />
-  <img src="https://img.shields.io/badge/PostgreSQL-0D1117?style=flat-square&logo=postgresql&logoColor=4169E1"  alt="PostgreSQL 0D1117" />
-  <img src="https://img.shields.io/badge/Redis-0D1117?style=flat-square&logo=redis&logoColor=DC382D"  alt="Redis 0D1117" />
-  <img src="https://img.shields.io/badge/Docker-0D1117?style=flat-square&logo=docker&logoColor=2496ED"  alt="Docker 0D1117" />
-</p>
-</details>
-
-<details open>
-<summary><b>🎟️ Crazy Tickets</b> — Event Ticketing Platform (Australia) @ GEEKIFY</summary>
-<br/>
-
-- 🏗️ Laravel APIs for ticket sales, seller & agent operations, order management
-- 🖥️ Next.js frontend with multi-role dashboards
-- 🔐 Role-based access across 5 user types
-
-<p>
-  <img src="https://img.shields.io/badge/Laravel-0D1117?style=flat-square&logo=laravel&logoColor=FF2D20"  alt="Laravel 0D1117" />
-  <img src="https://img.shields.io/badge/Next.js-0D1117?style=flat-square&logo=nextdotjs&logoColor=white"  alt="Next.js 0D1117" />
-  <img src="https://img.shields.io/badge/MySQL-0D1117?style=flat-square&logo=mysql&logoColor=4479A1"  alt="MySQL 0D1117" />
-</p>
-</details>
-
-<details>
-<summary><b>📦 More projects</b> — Healthcare · Real Estate · E-commerce · Chat · WordPress AI</summary>
-<br/>
-
-| Project | What it does | Stack |
-|---|---|---|
-| 🏥 **Patient Management System** | EHR records, appointment scheduling, and dashboards for healthcare workflows | `Laravel` `MySQL` `REST API` |
-| 🏠 **Real Estate Platform** | Role-based dashboards and secure property offers | `React` `Firebase` `Stripe` |
-| 🛍️ **Bio-Xin E-commerce** | E-commerce platform with **30% faster load times** | `Laravel` `MySQL` |
-| 💬 **Real-Time Chat App** | Live messaging with sockets | `Socket.io` `Next.js` `Express` |
-| 🔌 **AI WordPress SEO Plugin** | AI-generated meta descriptions for SEO workflows | `PHP` `Laravel` `AI` |
-
-</details>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:00d9ff,50:3b82f6,100:8b5cf6"  alt="Section divider" />
-## `> neofetch --stats`
+### Signal
 
 <div align="center">
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=DeveloperDolon&theme=dark&hide_border=true&background=0D1117&stroke=0D1117&ring=00D9FF&fire=8B5CF6&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00D9FF&sideLabels=00D9FF&dates=8B949E" alt="GitHub contribution streak for DeveloperDolon" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=DeveloperDolon&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=8B5CF6&text_color=FFFFFF&rank_icon=github" alt="GitHub stats for DeveloperDolon" />
-</div>
-
-<div align="center">
-  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DeveloperDolon&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=FFFFFF&langs_count=8" alt="Top programming languages used by DeveloperDolon" />
-</div>
-
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=DeveloperDolon&bg_color=0D1117&color=00D9FF&line=00D9FF&point=8B5CF6&area=true&hide_border=true&area_color=00D9FF" alt="GitHub activity graph for DeveloperDolon" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=DeveloperDolon&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=8B5CF6&text_color=C9D1D9&rank_icon=github" alt="GitHub stats for DeveloperDolon" />
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=DeveloperDolon&theme=dark&hide_border=true&background=0D1117&stroke=0D1117&ring=00D9FF&fire=8B5CF6&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00D9FF&sideLabels=00D9FF&dates=8B949E" alt="GitHub contribution streak for DeveloperDolon" />
 </div>
 
 <div align="center">
@@ -281,40 +146,16 @@ A production-grade, self-hosted AI assistant built around a multi-agent LangGrap
   </picture>
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:00d9ff,50:3b82f6,100:8b5cf6"  alt="Section divider" />
-
-## `> ping dolon --message="let's build something"`
-
-<div align="center">
-
-Open to **AI product work, backend/full-stack roles, and meaningful collaborations**.
-If you're building something ambitious, let's talk.
-
 <br/>
 
-<a href="https://dolon-roy.vercel.app/"><img src="https://img.shields.io/badge/🌐_Visit_My_Portfolio-0D1117?style=for-the-badge&logoColor=00D9FF"  alt="🌐 Visit My Portfolio 0D1117" /></a>
-<a href="mailto:dolonr718@gmail.com"><img src="https://img.shields.io/badge/📧_Send_an_Email-0D1117?style=for-the-badge&logoColor=EA4335"  alt="📧 Send an Email 0D1117" /></a>
-<a href="https://www.linkedin.com/in/dolon-chandra-roy-5a4abb237/"><img src="https://img.shields.io/badge/💼_Connect_on_LinkedIn-0D1117?style=for-the-badge&logoColor=0A66C2"  alt="💼 Connect on LinkedIn 0D1117" /></a>
-
-<br/><br/>
-
-| | |
-|:--:|:---|
-| 📍 | **Dhaka, Bangladesh** |
-| 📞 | [+880 1856912067](tel:+8801856912067) |
-| 📧 | [dolonr718@gmail.com](mailto:dolonr718@gmail.com) |
-| 🌐 | [dolon-roy.vercel.app](https://dolon-roy.vercel.app/) |
-| 🐙 | [github.com/DeveloperDolon](https://github.com/DeveloperDolon) |
-| 💼 | [linkedin.com/in/dolon-chandra-roy-5a4abb237](https://www.linkedin.com/in/dolon-chandra-roy-5a4abb237/) |
-
+<div align="center">
+  <sub><b>Let’s build something intelligent.</b></sub><br/><br/>
+  <a href="https://dolon-roy.vercel.app/">dolon-roy.vercel.app</a> &nbsp;·&nbsp;
+  <a href="mailto:dolonr718@gmail.com">dolonr718@gmail.com</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/dolon-chandra-roy-5a4abb237/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://github.com/DeveloperDolon">GitHub</a>
 </div>
 
 <br/>
 
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&quote=Build%20things%20that%20matter.%20Keep%20them%20clean.%20Ship%20them%20well.&author=Dolon%20Roy" width="70%" alt="Quote" />
-</div>
-
-<br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:00d9ff,50:3b82f6,100:8b5cf6&section=footer&text=Let's%20build%20something%20meaningful&fontSize=22&fontColor=ffffff&fontAlignY=70&animation=twinkling"  alt="Footer decorative wave" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:00d9ff,50:3b82f6,100:8b5cf6&section=footer" alt="Footer wave" />
